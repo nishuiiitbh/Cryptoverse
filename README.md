@@ -1,13 +1,35 @@
-# Cryptoverse - Explore the World of Cryptocurrency
+# Cryptoverse
+
+A React dashboard for exploring cryptocurrencies: live prices, market stats, price history charts and crypto news.
 
 ![Cryptoverse](https://i.ibb.co/8gh5Jc8/image.png)
 
-### [🌟 Become a top 1% Next.js developer in only one course](https://jsmastery.pro/next15)
-### [🚀 Land your dream programming job in 6 months](https://jsmastery.pro/masterclass)
+## Features
 
-## Introduction
-This is a code repository for the corresponding video tutorial. 
+- **Home:** global crypto market stats, plus the top coins and latest news
+- **Cryptocurrencies:** list of coins, with search
+- **Coin details:** price, market cap, volume, supply and a **price history line chart** over different time periods
+- **Exchanges:** list of crypto exchanges
+- **News:** latest crypto news articles
 
-In this video, we will create a cryptocurrency app. We're going to use React and multiple APIs powered by https://rapidapi.com.
+## Tech Stack
 
-By the end of this video, you will become the master of working with APIs.
+| Area | Tech |
+|---|---|
+| UI | React, Ant Design, React Router |
+| State & data fetching | Redux Toolkit + **RTK Query** (`cryptoApi`, `cryptoNewsApi`) |
+| Charts | Chart.js, react-chartjs-2 |
+| Data | Coin and news APIs via RapidAPI |
+| Utils | millify (number formatting) |
+
+## Run Locally
+
+```bash
+npm install
+cp .env.example .env    # add your RapidAPI key and hosts
+npm start
+```
+
+## Credits
+
+Built while following the [JavaScript Mastery](https://www.youtube.com/@javascriptmastery) Cryptoverse tutorial, as practice with Redux Toolkit, RTK Query and third-party APIs.
